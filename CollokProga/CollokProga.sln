@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CollokProga", "CollokProga.csproj", "{FB8F8718-E88A-48EE-A96E-C5E830531E12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB8F8718-E88A-48EE-A96E-C5E830531E12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB8F8718-E88A-48EE-A96E-C5E830531E12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB8F8718-E88A-48EE-A96E-C5E830531E12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB8F8718-E88A-48EE-A96E-C5E830531E12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79AD04B5-3025-4E75-AE2C-DF347B087632}
+	EndGlobalSection
+EndGlobal
