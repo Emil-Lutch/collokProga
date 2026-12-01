@@ -1,0 +1,7 @@
+C:\Users\student\Desktop\gaz_collok\CollokProga\bin\Debug\CollokProga.exe.config
+C:\Users\student\Desktop\gaz_collok\CollokProga\bin\Debug\CollokProga.exe
+C:\Users\student\Desktop\gaz_collok\CollokProga\bin\Debug\CollokProga.pdb
+C:\Users\student\Desktop\gaz_collok\CollokProga\obj\Debug\CollokProga.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\gaz_collok\CollokProga\obj\Debug\CollokProga.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\gaz_collok\CollokProga\obj\Debug\CollokProga.exe
+C:\Users\student\Desktop\gaz_collok\CollokProga\obj\Debug\CollokProga.pdb
